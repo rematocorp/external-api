@@ -10,11 +10,15 @@ Instead of copy-pasting data into a chat, the AI can securely query systems dire
 |---|---|
 | URL | `https://api.ai-tools.remato.com/mcp` |
 | Transport | Streamable HTTP |
-| Auth | `x-api-key: <Remato admin API key>` or `OAuth` |
+| Auth | OAuth (sign in through the browser) or `x-api-key: <Remato API key>` |
 | Health probe | `GET https://api.ai-tools.remato.com/mcp/health` (no auth) |
 | Rate limit | 100 req/min per key |
 
-The key must belong to an organization admin — non-admin keys are rejected at the MCP layer. Contact Remato Support for API access.
+## API keys
+
+Create a key in the Remato app under **Settings → My account → API keys**. You can use a key if you are an organization admin or have a role with the **External API** permission. If the API keys section is missing, your organization does not have API access yet: contact Remato.
+
+What the assistant can do is limited by the key owner's Remato permissions. A key whose owner has fewer permissions still connects, but some tools return errors or fewer results. An organization admin's key gives access to every tool.
 
 ## Installation guides
 
